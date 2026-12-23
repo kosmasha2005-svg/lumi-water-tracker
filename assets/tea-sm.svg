@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="58.6182" height="58.6182" viewBox="0 0 58.6182 58.6182" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Tea">
+<g id="Vector">
+<use xlink:href="#stroke0_0_86" fill="#4ED75B"/>
+<mask id="stroke1_0_86" fill="white">
+<use xlink:href="#stroke0_0_86"/>
+</mask>
+<path d="M57.397 29.3091C57.397 44.8216 44.8216 57.397 29.3091 57.397C13.7966 57.397 1.22121 44.8216 1.22121 29.3091C1.22121 13.7966 13.7966 1.22121 29.3091 1.22121C44.8216 1.22121 57.397 13.7966 57.397 29.3091Z" stroke-width="6.51313" stroke="#A9FFC6" mask="url(#stroke1_0_86)"/>
+</g>
+<path id="Vector_2" d="M18.3182 40.3C18.3182 26.8667 26.8667 18.3182 40.3 18.3182C40.3 31.7515 31.7515 40.3 18.3182 40.3Z" fill="white"/>
+<g id="Vector_3">
+<path d="M18.3182 40.3L31.7515 26.8667Z" fill="#4ED75B"/>
+<path d="M18.3182 40.3L31.7515 26.8667" stroke-width="2.19818" stroke-linecap="round" stroke="#4ED75B"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_86" d="M29.3091 57.397C44.8216 57.397 57.397 44.8216 57.397 29.3091C57.397 13.7966 44.8216 1.22121 29.3091 1.22121C13.7966 1.22121 1.22121 13.7966 1.22121 29.3091C1.22121 44.8216 13.7966 57.397 29.3091 57.397Z"/>
+</defs>
+</svg>

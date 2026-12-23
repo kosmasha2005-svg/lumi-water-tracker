@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="247.8" height="333.94" viewBox="0 0 247.8 333.94" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Glass (empty)">
+<path id="Water level" d="M26.111 216.862L32.2116 295.698C34.6896 316.1 46.2536 326.295 66.9036 326.295H180.892C201.542 326.295 213.106 316.1 215.584 295.698L221.684 216.862H26.111Z" fill="url(#paint0_linear_0_100)"/>
+<ellipse id="Water surface" cx="123.9" cy="217.452" rx="95.4291" ry="5.31" fill="#BFF5FF"/>
+<path id="Vector" d="M9.91246 7.64695L32.2145 295.702C34.6925 316.095 46.2565 326.292 66.9065 326.292H180.894C201.544 326.292 213.108 316.095 215.586 295.702L237.888 7.64695" stroke-width="3.0975" stroke="#8DD7FF" stroke-opacity="0.75"/>
+<path id="Vector_2" d="M237.888 7.64739C237.888 11.167 186.854 14.0203 123.9 14.0203C60.9466 14.0203 9.91246 11.167 9.91246 7.64739C9.91246 4.12774 60.9466 1.27449 123.9 1.27449C186.854 1.27449 237.888 4.12774 237.888 7.64739Z" stroke-width="2.478" stroke="#8DD7FF" stroke-opacity="0.6"/>
+<path id="Vector_3" d="M32.2138 33.1391H47.0818L61.9498 282.957H52.0378L32.2138 33.1391Z" fill="white" fill-opacity="0.8"/>
+<path id="Vector_4" d="M208.152 50.9831H214.347L203.196 254.916H198.24L208.152 50.9831Z" fill="white" fill-opacity="0.65"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_100" x1="123.898" y1="216.862" x2="123.898" y2="326.295" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A3EDFF"/>
+<stop offset="1" stop-color="#40BCFF"/>
+</linearGradient>
+</defs>
+</svg>

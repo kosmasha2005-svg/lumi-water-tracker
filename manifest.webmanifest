@@ -1,0 +1,14 @@
+{
+  "name": "LUMI · Water Tracker",
+  "short_name": "LUMI",
+  "description": "A gentle water tracker with LUMI, your little water companion.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#eef9ff",
+  "icons": [
+    { "src": "assets/lumi-reward.png", "sizes": "1024x1024", "type": "image/png" },
+    { "src": "assets/lumi.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

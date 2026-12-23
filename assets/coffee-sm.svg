@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Coffee">
+<g id="Vector">
+<use xlink:href="#stroke0_0_27" fill="#764B2A"/>
+<mask id="stroke1_0_27" fill="white">
+<use xlink:href="#stroke0_0_27"/>
+</mask>
+<path d="M60.7083 31C60.7083 47.4075 47.4075 60.7083 31 60.7083C14.5925 60.7083 1.29167 47.4075 1.29167 31C1.29167 14.5925 14.5925 1.29167 31 1.29167C47.4075 1.29167 60.7083 14.5925 60.7083 31Z" stroke-width="6.88889" stroke="#D0B49E" mask="url(#stroke1_0_27)"/>
+</g>
+<path id="Vector_2" d="M23.8964 43.3047C28.8388 46.1581 36.026 42.9623 39.9495 36.1666C43.8731 29.3708 43.0471 21.5486 38.1048 18.6951C33.1624 15.8416 25.9752 19.0375 22.0517 25.8332C18.1282 32.629 18.9541 40.4512 23.8964 43.3047Z" fill="white"/>
+<path id="Vector_3" d="M27.7065 19.9262C32.7455 26.0611 32.0481 32.4961 25.6141 39.2312" stroke-width="2.325" stroke-linecap="round" stroke="#A9764E"/>
+</g>
+<defs>
+<path id="stroke0_0_27" d="M31 60.7083C47.4075 60.7083 60.7083 47.4075 60.7083 31C60.7083 14.5925 47.4075 1.29167 31 1.29167C14.5925 1.29167 1.29167 14.5925 1.29167 31C1.29167 47.4075 14.5925 60.7083 31 60.7083Z"/>
+</defs>
+</svg>

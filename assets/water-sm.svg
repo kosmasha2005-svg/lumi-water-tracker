@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Water">
+<g id="Vector">
+<use xlink:href="#stroke0_0_92" fill="#40BCFF"/>
+<mask id="stroke1_0_92" fill="white">
+<use xlink:href="#stroke0_0_92"/>
+</mask>
+<path d="M60.7083 31C60.7083 47.4075 47.4075 60.7083 31 60.7083C14.5925 60.7083 1.29167 47.4075 1.29167 31C1.29167 14.5925 14.5925 1.29167 31 1.29167C47.4075 1.29167 60.7083 14.5925 60.7083 31Z" stroke-width="1.72222" stroke="#C0E9FF" mask="url(#stroke1_0_92)"/>
+</g>
+<path id="Vector_2" d="M31 15.5C31 15.5 20.6667 27.125 20.6667 34.2292C20.6667 40.0417 25.3167 44.5625 31 44.5625C36.6833 44.5625 41.3333 40.0417 41.3333 34.2292C41.3333 27.125 31 15.5 31 15.5Z" fill="white"/>
+</g>
+<defs>
+<path id="stroke0_0_92" d="M31 60.7083C47.4075 60.7083 60.7083 47.4075 60.7083 31C60.7083 14.5925 47.4075 1.29167 31 1.29167C14.5925 1.29167 1.29167 14.5925 1.29167 31C1.29167 47.4075 14.5925 60.7083 31 60.7083Z"/>
+</defs>
+</svg>
