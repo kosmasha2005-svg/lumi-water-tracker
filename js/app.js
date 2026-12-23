@@ -2,6 +2,7 @@
 import * as S from './store.js';
 import { WARDROBE, ITEM_KIND, THEMES, PLANS } from './data.js';
 import { $, img, esc, spaced, cta, modal, closeModal, iosAlert, toast, clearToast, drinkIcon } from './ui.js';
+import { updateFlight } from './flight.js';
 import { screens, view, sheet, stage, carousel, drinksBody, goalWheel, weekStart } from './screens.js';
 
 const { state, save } = S;
@@ -22,7 +23,7 @@ function layout() {
 function fit() {
   root.querySelectorAll('.fit').forEach((el) => {
     const room = root.offsetHeight - Number(el.dataset.b), k = Math.min(1, room / Number(el.dataset.h));
-    el.style.transform = `translateY(${el.id === 'stage' ? Math.max(0, (room - Number(el.dataset.h)) / 2) : 0}px) scale(${k})`;
+    el.style.transform = `translateY(${el.classList.contains('stage') ? Math.max(0, (room - Number(el.dataset.h)) / 2) : 0}px) scale(${k})`;
   });
 }
 
@@ -37,10 +38,10 @@ function render(animate) {
   root.dataset.name = current;
   if (animate) { root.classList.remove('enter'); void root.offsetWidth; root.classList.add('enter'); }
   document.body.dataset.theme = state.theme;
-  fit();
+  fit(); updateFlight();
 }
 function prepare(name) {
-  if (name === 'home') Object.assign(view, { callouts: false, lumi: 'idle', bubble: '', added: null });
+  if (name === 'home') Object.assign(view, { callouts: false, lumi: 'idle', poked: false, bubble: '', added: null });
   if (name === 'drinks') view.query = '';
   if (name === 'calendar' && current === 'home') Object.assign(view, { period: 'day', day: S.today(), allHistory: false });
   if (name === 'goal' || name === 'pickGoal') view.goal = state.goal;
@@ -65,7 +66,7 @@ addEventListener('popstate', (e) => {
 
 /* ---------- home ---------- */
 let homeTimer;
-const refreshStage = (layers) => { const el = $('#stage'); if (el) el.innerHTML = stage(layers); };
+const refreshStage = (layers) => { const el = $('#stage'); if (el) el.innerHTML = stage(layers); updateFlight(); };
 const refreshSheet = () => { const el = $('#sheet'); if (el) el.innerHTML = sheet(); };
 /** Short message in place of the progress line. */
 function homeToast(text, icon) { toast(text, { icon, y: 268 }); document.body.classList.add('has-home-toast'); }
@@ -73,7 +74,7 @@ function homeToast(text, icon) { toast(text, { icon, y: 268 }); document.body.cl
 function settle(ms = 2600) {
   clearTimeout(homeTimer);
   homeTimer = setTimeout(() => {
-    Object.assign(view, { lumi: 'idle', bubble: '', added: null, callouts: false });
+    Object.assign(view, { lumi: 'idle', poked: false, bubble: '', added: null, callouts: false });
     if (current === 'home') refreshStage();
   }, ms);
 }
@@ -82,7 +83,7 @@ function addDrink() {
   const d = S.drink(state.selected), ml = state.portion, wasReached = S.reached(S.today()), bestBefore = S.record();
   if (!state.coached) { save({ coached: true }); $('.coach')?.remove(); }
   S.addEntry(d.id, ml);
-  Object.assign(view, { callouts: false, added: { drink: d, ml }, lumi: 'happy', bubble: 'Another sip — great!' });
+  Object.assign(view, { callouts: false, added: { drink: d, ml }, lumi: 'happy', poked: false, bubble: 'Another sip — great!' });
   pour(ml);
   if (!d.solid) homeToast(`${d.name} added · ${ml} ml`);
   if (!wasReached && S.reached(S.today()) && state.rewarded !== S.today()) {
@@ -118,7 +119,7 @@ function selectDrink(id) {
   save({ selected: id });
   if (current !== 'home') return go('home', { replace: true });
   refreshSheet();
-  Object.assign(view, { lumi: 'watch', bubble: 'Hiiii', added: null });
+  Object.assign(view, { lumi: 'watch', poked: false, bubble: 'Hiiii', added: null });
   refreshStage(); settle(2200);
 }
 
@@ -191,7 +192,7 @@ const actions = {
   portion(n) { save({ portion: Math.min(1000, Math.max(50, state.portion + Number(n))) }); refreshSheet(); $(`[data-act=portion][data-arg="${n}"]`).focus({ preventScroll: true }); },
   coached() { save({ coached: true }); $('.coach').remove(); },
   callouts() { view.callouts = !view.callouts; view.added = null; refreshStage(); settle(4000); $('.glass').focus({ preventScroll: true }); },
-  pokeLumi() { Object.assign(view, { lumi: 'happy', bubble: 'Hiiii' }); refreshStage(); settle(1800); },
+  pokeLumi() { Object.assign(view, { lumi: 'happy', poked: true, bubble: 'Hiiii' }); refreshStage(); settle(1800); },
 
   addCustom() {
     const d = S.addCustomDrink(view.query);

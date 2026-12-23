@@ -10,7 +10,7 @@ const chevron = '<span class="chev">›</span>';
 
 /** Transient view state: not saved between launches. */
 export const view = {
-  goal: 2000, callouts: false, lumi: 'idle', bubble: '', added: null,
+  goal: 2000, callouts: false, lumi: 'idle', poked: false, bubble: '', added: null,
   query: '', period: 'day', day: null, allHistory: false,
   tab: 'hat', look: null, savedLook: false, plan: 'year', pay: 'apple', from: 'settings', unlocking: false,
 };
@@ -88,11 +88,8 @@ export function stage(entriesLayers = S.layers(S.today())) {
   const g = geometry(entriesLayers, state.goal);
   let extra = '';
   if (view.added) extra += `<span class="added" style="top:${g.level}px;color:${view.added.drink.label || view.added.drink.color}">+${view.added.ml} ml</span>`;
-  if (state.premium) {
-    const top = { idle: 0, watch: Math.min(200, g.level + 7), happy: Math.max(-6, g.level - 110) }[view.lumi];
-    extra += `<button class="fly ${view.lumi}" style="top:${top}px" data-act="pokeLumi" aria-label="LUMI">${lumi({ mood: view.lumi === 'happy' ? 'happy' : 'calm' })}</button>`;
-    if (view.bubble) extra += `<span class="speech ${view.lumi}" style="top:${view.lumi === 'happy' ? Math.max(-36, top - 44) : top - 10}px">${esc(view.bubble)}</span>`;
-  }
+  // The spot next to the drink level where LUMI comes to watch or to cheer.
+  view.levelY = { watch: Math.min(200, g.level + 7), happy: Math.max(-6, g.level - 110) };
   return glassHtml(entriesLayers, state.goal, view.callouts) + extra;
 }
 
@@ -103,6 +100,7 @@ const home = () => `<div class="home">
     <button class="round" data-act="go" data-arg="achievements" aria-label="Achievements">${img('ic-stats')}</button>
     <button class="round" data-act="go" data-arg="settings" aria-label="Settings">${img('ic-gear')}</button></div>
   <div class="stage fit" id="stage" data-h="387" data-b="393">${stage()}</div>
+  ${state.premium ? '<div class="stage air fit" data-h="387" data-b="393"><button id="fly" class="fly" data-act="pokeLumi" aria-label="LUMI"></button><span id="say" class="speech" hidden></span></div>' : ''}
   <section class="sheet" id="sheet">${sheet()}</section>
   ${state.coached ? '' : `<button class="coach" data-act="coached">${img('coach-bubble')}<span><b>Tap a drink</b>and add your first sip — it will settle into the glass as a layer.</span></button>`}</div>`;
 
