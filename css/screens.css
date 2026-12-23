@@ -199,10 +199,9 @@ input[type=time] { position: absolute; inset: 0; width: 100%; height: 100%; opac
 .paywall .pw { position: absolute; left: 90px; top: 70px; width: 180px; }
 .paywall h1 { position: absolute; inset: 248px 0 auto; text-align: center; font-size: 32px; line-height: 44px; font-weight: 700; }
 .paywall .fit > p { position: absolute; inset: 290px 0 auto; text-align: center; font-weight: 400; color: var(--ink-2); }
-.paywall ul { position: absolute; left: 36px; top: 332px; display: grid; gap: 20px; color: var(--row); }
+.paywall ul { position: absolute; left: 36px; top: 350px; display: grid; gap: 20px; color: var(--row); }
 .paywall li { display: flex; align-items: center; gap: 10px; height: 20px; }
 .paywall li i { width: 20px; height: 20px; border-radius: 50%; background: var(--water); color: #fff; font-size: 12px; font-weight: 800; display: grid; place-items: center; }
-.paywall li em { padding: 2px 7px; border-radius: 99px; background: #ffe3cf; color: #d85c00; font-size: 11px; font-weight: 700; }
 .plans { position: absolute; left: 24px; top: 532px; display: flex; gap: 12px; }
 .plan { width: 150px; height: 96px; padding: 14px 16px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-size: 13px; font-weight: 400; color: var(--ink-2); }
 .plan > span { width: 100%; display: flex; justify-content: space-between; font-size: 16px; color: #000; } .plan b { font-weight: 700; }

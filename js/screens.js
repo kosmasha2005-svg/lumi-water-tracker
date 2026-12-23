@@ -100,7 +100,7 @@ const home = () => `<div class="home">
     <button class="round" data-act="go" data-arg="achievements" aria-label="Achievements">${img('ic-stats')}</button>
     <button class="round" data-act="go" data-arg="settings" aria-label="Settings">${img('ic-gear')}</button></div>
   <div class="stage fit" id="stage" data-h="387" data-b="393">${stage()}</div>
-  ${state.premium ? '<div class="stage air fit" data-h="387" data-b="393"><button id="fly" class="fly" data-act="pokeLumi" aria-label="LUMI"></button><span id="say" class="speech" hidden></span></div>' : ''}
+  <div class="stage air fit" data-h="387" data-b="393"><button id="fly" class="fly" data-act="pokeLumi" aria-label="LUMI"></button><span id="say" class="speech" hidden></span></div>
   <section class="sheet" id="sheet">${sheet()}</section>
   ${state.coached ? '' : `<button class="coach" data-act="coached">${img('coach-bubble')}<span><b>Tap a drink</b>and add your first sip — it will settle into the glass as a layer.</span></button>`}</div>`;
 
@@ -214,8 +214,8 @@ const planCard = (id) => {
   const p = PLANS[id], on = view.plan === id;
   return `<button class="plan ${on ? 'on' : ''}" role="radio" aria-checked="${on}" data-act="plan" data-arg="${id}"><span><b>${p.name}</b><i>${on ? '✓' : ''}</i></span>${p.price} / ${p.per}${id === 'year' ? '<em>Save 44%</em>' : ''}</button>`;
 };
-const premium = () => `<div class="paywall">${close}${fit(`${lumi({ wear: false, cls: 'pw' })}<h1>Premium</h1><p>Let LUMI live with you on the home screen</p>
-  <ul>${['Full LUMI wardrobe', 'LUMI flies on the home screen <em>New</em>', 'App themes', 'Extended history &amp; stats'].map((t) => `<li><i>✓</i>${t}</li>`).join('')}</ul>
+const premium = () => `<div class="paywall">${close}${fit(`${lumi({ wear: false, cls: 'pw' })}<h1>Premium</h1><p>Unlock the full wardrobe and new themes</p>
+  <ul>${['Full LUMI wardrobe', 'App themes', 'Extended history &amp; stats'].map((t) => `<li><i>✓</i>${t}</li>`).join('')}</ul>
   <div class="plans" role="radiogroup" aria-label="Plan">${planCard('month')}${planCard('year')}</div>`, 635, 130)}${cta('Continue', 'go', { cls: 'up', arg: 'payment' })}<button class="under" data-act="restore">Restore purchases</button></div>`;
 
 const payment = () => {
